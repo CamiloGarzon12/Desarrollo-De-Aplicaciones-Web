@@ -1,0 +1,74 @@
+#martillotr {
+    position: relative;
+    left: 10px;
+    transition: left 1.5s;
+    -webkit-transition: left 1.5s;
+    -moz-transition: left 1.5s;
+    -o-transition: left 1.5s;
+    -ms-transition: left 1.5s;
+    margin-bottom: 30px;
+}
+
+#martillotr:hover {
+    position: relative;
+    left: 400px;
+}
+
+#martillotr2 {
+    background-color: orange;
+    position: relative;
+    left: 10px;
+    width: 105px;
+    height: 185px;
+    transition: left 1.5s, background-color 2s, width 1s, height 1s, padding-left 1s, padding-top 1s;
+    -webkit-transition: left 1.5s, background-color 2s, width 1s, height 1s, padding-left 1s, padding-top 1s;
+    -moz-transition: left 1.5s, background-color 2s, width 1s, height 1s, padding-left 1s, padding-top 1s;
+    -o-transition: left 1.5s, background-color 2s, width 1s, height 1s, padding-left 1s, padding-top 1s;
+    -ms-transition: left 1.5s, background-color 2s, width 1s, height 1s, padding-left 1s, padding-top 1s;
+    margin-bottom: 30px;
+}
+
+#martillotr2:hover {
+    position: relative;
+    background-color: black;
+    left: 400px;
+    width: 200px;
+    height: 200px;
+    padding-left: 100px;
+    padding-top: 20px;
+}
+
+#martillotr3 {
+    width: 200px;
+    opacity: 1;
+    -webkit-opacity: 1;
+    -moz-opacity: 1;
+    -o-opacity: 1;
+    transition: opacity 2s ease-out .5s;
+    -webkit-transition: opacity 2s ease-out .5s;
+    -moz-transition: opacity 2s ease-out .5s;
+    -o-transition: opacity 2s ease-out .5s;
+    -ms-transition: opacity 2s ease-out .5s;
+}
+
+#martillotr3:hover {
+    opacity: 0;
+    -webkit-opacity: 0;
+    -moz-opacity: 0;
+    -o-opacity: 0;
+    -ms-opacity: 0;
+}
+
+#di {
+    width: 850px;
+    height: auto;
+    padding: 10px;
+    background-color: #bebebed3;
+    border: 1px solid #67676b;
+    border-radius: 5px;
+}
+#columnas {
+    column-count: 3;
+    column-gap: 50px;
+    column-rule: 2px double black;
+}

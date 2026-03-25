@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>        
+        #movimiento {
+            display: inline-block;
+            white-space: nowrap;
+            animation: mover 4s infinite alternate ease-in-out;
+        }
+
+        @keyframes mover {
+        from {
+            transform: translateX(5%);
+            }
+        to {
+            transform: translateX(155%);
+            }
+        }
+        
+        
+    </style>
+
+    <title> ARQUITECTURAS WEB</title>
+</head>
+<body>
+
+    <header style="
+        background-color:#5B21B6;
+        overflow: hidden;
+        color: white;
+        padding: 14px;
+            ">
+        <h1 id="movimiento">ARQUITECTURAS WEB</h1>
+    </header> 
+   
+    <br>
+   
+   <nav style="background-color:#DDD6FE; 
+            border-radius: 10px;
+            
+                ">
+        <ul style="display: flex;
+            gap: 100px;
+            list-style: none;
+            padding: 8px 5px 8px 5px;
+            justify-content: center;
+            font-weight: bold;
+            text-decoration: none;
+             
+        ">
+
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="ArquitecturasWeb.html">Arquitecturas Web</a></li>  
+            <li><a href="frontend.html">Frontend</a></li>  
+        </ul>
+    </nav>
+
+    <section style="color: black;">
+        <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);
+                background-color: #F5F3FF;
+                text-align: center;
+        "> TIPOS DE ARQUITECTURAS WEB </h2>
+        
+        <article>
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        MONOLITICAS:
+                    </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                    <div class="accordion-body" style="text-align: justify;">
+                        <p> La arquitectura monolítica es un enfoque tradicional en el que toda la aplicación se desarrolla como una sola unidad. En este modelo, todos los componentes del sistema, 
+                            como la interfaz de usuario, la lógica de negocio y el acceso a datos, se encuentran integrados en un mismo proyecto y se ejecutan como un solo servicio.
+
+                            <br>Este tipo de arquitectura es común en aplicaciones pequeñas o en etapas iniciales de desarrollo, donde la simplicidad es más importante que la escalabilidad.
+                        </p>
+                        <p> <img src="../imagenes/modelo-monolitico.png" width="500" height="500"> </p>
+                        <p>
+                            <h3>Caracteristicas</h3>
+                            <ul>
+                                <li>Código centralizado.</li>
+                                <li>Un solo despliegue. </li>
+                                <li> Estructura simple.</li>
+                            </ul>
+
+                            <h3>Ventajas</h3>
+                            <ul>
+                                <li>Fácil de desarrollar y entender.</li>
+                                <li> Ideal para proyectos pequeños.</li>
+                                <li>Menor tiempo de implementación.</li>
+                            </ul>
+
+                            <h3>Desventajas</h3>
+                            <ul>
+                                <li>Difícil de escalar.</li>
+                                <li>Cambios afectan toda la aplicación.</li>
+                                <li>Mantenimiento complicado en sistemas grandes.</li>
+                            </ul>
+                        </p>
+                    </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        MICROSERVICIOS
+                    </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                    
+                        <p> En este modelo, la aplicación se divide en múltiples servicios pequeños e independientes, donde cada uno se encarga de una función específica. 
+                            Cada servicio puede desarrollarse, desplegarse y mantenerse de forma autónoma.
+                            <br> Estos servicios se comunican mediante APIs, lo que permite una mayor flexibilidad y facilita la integración con otros sistemas. 
+                            Es una arquitectura ampliamente utilizada en aplicaciones modernas y de gran escala.</p>
+                        <p> <img src="../imagenes/microservicios.png" width="600" height="500"> </p>
+                        
+                        <p>
+                            <h3>Caracteristicas</h3>
+                            <ul>
+                                <li>Servicios independientes.</li>
+                                <li>Comunicación mediante APIs. </li>
+                                <li>Uso de diferentes tecnologías.</li>
+                            </ul>
+
+                            <h3>Ventajas</h3>
+                            <ul>
+                                <li>Escalabilidad independiente.</li>
+                                <li>Mejor organización del sistema.</li>
+                                <li>Facilita el trabajo en equipo.</li>
+                            </ul>
+
+                            <h3>Desventajas</h3>
+                            <ul>
+                                <li>Mayor complejidad.</li>
+                                <li>Requiere más infraestructura.</li>
+                                <li>Comunicación entre servicios puede ser difícil.</li>
+                            </ul>
+                        </p>
+                    </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        SIN SERVIDOR
+                    </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        
+                        <p> La arquitectura serverless es un modelo moderno donde el desarrollador no necesita gestionar servidores. En su lugar, utiliza servicios en la nube que ejecutan funciones bajo demanda,
+                            respondiendo a eventos específicos.
+
+                            <br> Este enfoque permite enfocarse únicamente en el desarrollo del código, mientras el proveedor se encarga de la infraestructura, escalabilidad y disponibilidad del sistema. </p>
+                        <p> <img src="../imagenes/serveless.jpg" width="600" height="500"> </p>
+                        <p>
+                            <h3>Caracteristicas</h3>
+                            <ul>
+                                <li>Ejecución por eventos.</li>
+                                <li>Escalabilidad automática. </li>
+                                <li>Pago por uso.</li>
+                            </ul>
+
+                            <h3>Ventajas</h3>
+                            <ul>
+                                <li>Menor costo en aplicaciones pequeñas.</li>
+                                <li>No requiere administración de servidores.</li>
+                                <li>Alta disponibilidad.</li>
+                            </ul>
+
+                            <h3>Desventajas</h3>
+                            <ul>
+                                <li>Dependencia del proveedor.</li>
+                                <li>Posibles retrasos en ejecución.</li>
+                                <li>Limitaciones en personalización.</li>
+                            </ul>
+                        </p>    
+                    </div>
+                    </div>
+                </div>
+
+
+                <div class = "accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target= "#collapseFour" aria-expanded="false" aria-controls="collapseFour" >
+                        ARQUITECTURA DE 3 CAPAS
+                    </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>La arquitectura de tres capas divide la aplicación en tres niveles bien definidos: la capa de presentación, la capa de lógica de negocio y la capa de datos. Cada capa cumple una función específica dentro del sistema.
+
+                            <br>Este modelo permite separar responsabilidades, lo que facilita el desarrollo, mantenimiento y escalabilidad de la aplicación. Es muy utilizado en sistemas empresariales y aplicaciones robustas.</p>
+                        <p><img src="../imagenes/3caps.jpg" width="500" height="400"></p>
+                          <p>
+                            <h3>Caracteristicas</h3>
+                            <ul>
+                                <li>Separación de responsabilidades.</li>
+                                <li>Estructura organizada. </li>
+                                <li>Mayor control del sistema.</li>
+                            </ul>
+
+                            <h3>Ventajas</h3>
+                            <ul>
+                                <li>Facilita el mantenimiento.</li>
+                                <li>Permite trabajar por partes.</li>
+                                <li>Mejora la escalabilidad.</li>
+                            </ul>
+
+                            <h3>Desventajas</h3>
+                            <ul>
+                                <li>Mayor complejidad inicial.</li>
+                                <li>Requiere planificación.</li>
+                            </ul>
+                        </p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </section>
+    
+    <br>
+
+    <section style="color: #080808;">
+        <h2 style="text-align: center;">¿CUANDO USAR CADA UNA?</h2><br>
+        <article style="background-color: #EDE9FE;">
+            <div style="
+                    text-align: justify;
+                    padding: 5px 10px 5px 10px;
+                    border-radius: 10px;  
+            " >
+                <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);">ARQUITECTURA MONOLITICA</h2>
+                <p>
+                    Se recomienda utilizar cuando el proyecto es pequeño o se encuentra en una etapa inicial de desarrollo.
+                    Es adecuada cuando:
+                    <ul>
+                        <li>El equipo de trabajo es reducido.</li>
+                        <li>Se requiere un desarrollo rápido.</li>
+                        <li>La aplicación no tiene alta complejidad.</li>
+                    </ul>
+                    Permite avanzar de forma sencilla sin enfrentar problemas de infraestructura compleja. 
+                </p>
+                    
+            </div>
+        </article>
+
+        <br>
+
+        <article style="background-color: #DDD6FE;">
+            <div style="
+                    text-align: justify;
+                    padding: 5px 10px 5px 10px;
+                    border-radius: 10px;  
+            " >
+                <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);">ARQUITECTURA MICROSERVICIOS</h2> 
+                <p>
+                    Se utiliza en aplicaciones grandes que requieren escalabilidad y alta disponibilidad.
+                    Es adecuada cuando:
+                    <ul>
+                        <li>Hay una gran cantidad de usuarios.</li>
+                        <li>El sistema es complejo.</li>
+                        <li>Se trabaja con equipos grandes.</li>
+                    </ul>
+                    Permite que cada componente funcione de manera independiente.
+                </p>
+                    
+            </div>
+        </article>
+
+        <br>
+
+        <article style="background-color: #EDE9FE;">
+            <div style="
+                    text-align: justify;
+                    padding: 5px 10px 5px 10px;
+                    border-radius: 10px;  
+            " >
+                <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);">ARQUITECTURA DE 3 CAPAS</h2> 
+                <p>
+                    Se recomienda para aplicaciones que necesitan una estructura organizada y mantenible.
+                    Es adecuada cuando:
+                    <ul>
+                        <li>Se requiere separación de responsabilidades.</li>
+                        <li>Se busca facilitar el mantenimiento.</li>
+                        <li>Se trabaja en sistemas empresariales.</li>
+                    </ul>
+                    Permite organizar el sistema en niveles claros y definidos.
+                </p>    
+            </div>
+        </article>
+
+        <br>
+
+        <article style="background-color: #DDD6FE;">
+            <div style="
+                    text-align: justify;
+                    padding: 5px 10px 5px 10px;
+                    border-radius: 10px;  
+            " >
+                <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);
+                    ">ARQUITECTURA SIN SERVIDOR (SERVELESS)</h2> 
+                <p>
+                    Se utiliza cuando se desea evitar la gestión de servidores y optimizar costos.
+                    Es adecuada cuando:
+                    <ul>
+                        <li>La aplicación tiene tráfico variable.</li>
+                        <li>Se ejecutan funciones específicas.</li>
+                        <li>Se necesita escalabilidad automática.</li>
+                    </ul>
+                    Permite enfocarse en el desarrollo sin preocuparse por la infraestructura.
+                </p>   
+                    
+            </div>
+        </article>
+    </section>
+    
+    <br>
+    
+    <aside style="
+        background-color: #F5F3FF;
+        border-radius: 10px;
+        display: flex;
+        padding: 3px 0px 3px 5px;
+        gap: 50px;
+        justify-content: center;
+    ">
+
+        <h3>Contenido</h3>
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="ArquitecturasWeb.html">Arquitectura Web</a></li>
+            <li><a href="frontend.html">Frontend</a></li>
+        </ul>
+
+        <h3>Temas Clave</h3>
+        <ul>
+            <li>Escalabilidad</li>
+            <li>Seguridad</li>
+            <li>Rendimiento</li>
+            <li>Disponibilidad</li>
+        </ul>
+
+        <h3>Conceptos</h3>
+        <ul>
+            <li><b>Frontend:</b> Parte visual</li>
+            <li><b>Backend:</b> Lógica</li>
+            <li><b>Base de datos:</b> Almacenamiento</li>
+        </ul>
+    </aside>
+    
+    <br>
+
+    <footer style="background-color: #9B85BE;
+                text-align: center;
+                color: white;
+                padding: 10px 0px 2px 0px;
+    "> <p> &copy; 2026 - Creado por : ANDRES CAMILO GARZON SANCHEZ </p>
+    </footer>
+
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

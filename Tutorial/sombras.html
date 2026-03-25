@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style1.css">
+    <link rel="stylesheet" href="css/sombras.css">
+    <link rel="shortcut icon" type="image/x-icon" href="imagenes/carita.ico">
+
+    <title>Sombras</title>
+</head>
+<body>
+    <header> <h1>Tutorial CSS Sombras</h1></header>
+    <nav>
+        <ul>    
+            <li><a href="index.html"> Home </a></li>
+            <li><a href="bordesYredondeos.html"> Bordes </a></li>
+            <li> <a href="sombras.html"> Sombras </a></li>   <!-- hacer -->
+            <li><a href="posicion.html">Posicion</a></li> <!-- hacer -->
+            <li><a href="transformacion.html"> Transformacion </a></li> <!-- hacer -->
+            <li><a href="formulario.html"> Formularios </a></li> <!-- hacer -->
+            <li><a href="imagenes.html"> Imagenes </a></li> <!-- hacer -->
+            <li><a href="iframe.html"> Iframe </a></li> <!-- hacer -->
+            <li><a href="transiciones.html"> Transiciones</a></li> <!-- hacer -->
+            <li><a href="columnas.html"> Columnas </a></li> <!-- hacer -->
+            <li><a href="video.html"> Videos </a></li> <!-- hacer -->
+            <li><a href="audio.html"> Audio </a></li> <!-- hacer -->
+            <li><a href="transparencias.html"> Transparencias </a></li> <!-- hacer -->
+            <li><a href="animacion.html"> Animacion </a></li> <!-- hacer -->
+            <li><a href="SVG.html"> SVG </a></li> <!-- hacer -->
+            <li><a href="contenidoEditable.html"> Contenido Editable </a></li> <!-- hacer -->
+            <li><a href="storage.html"> Storage </a></li> <!-- hacer -->
+        </ul>
+    </nav>
+
+    <section>
+        <h2> Sombras de (< div >) (cajas)</h2>
+        <article>
+            <p></p>
+            <h3>Ejemplo</h3>
+            <div id="sombra">
+                Con HTML5 podemos crear de una manera sencilla tanto sombras para zonas del HTML 
+                (< div >), (< article >), (< footer >), (< header >), como para textos. Aunque cada uno de estos tipos de sombras tiene su  
+                <br>Así, en el caso de la sombra aplicada a < div >, zonas o secciones del html utilizamos la propiedad box-shadow.
+            
+                <img src="imagenes/Captura de pantalla 2026-03-24 131506.png" alt="">
+                
+            </div> <br>
+            <p>
+                En este ejemplo, el primer valor (6px), indica el número de píxeles que se desviará la sombra horizontalmente.
+                <br>El segundo valor (20px), especifica el número de píxeles que se moverá la sombra verticalmente.
+                <br>El tercer valor (10px), es la suavidad que tendrá la sombra (a menor valor más duro será el borde de la sombra).
+                <br>El último valor pertenece al color de la sombra (indicando el nombre de color o su código hexadecimal). 
+            </p>
+        </article>
+
+        <article>
+            <h2> Sombra interna </h2>
+            <div id="sombraInterna"> Para crear sombras internas únicamente tenemos que añadir el valor inset al final de 'box-shadow'</div>  
+        </article>
+
+        <article>
+            <h2>Sombras de 'halos' o 'resplandores' </h2>
+            <P> Para crear un halo o resplandor que rodee una caja o el <div> que corresponda indicamos '0px' en los dos primeros valores y especificamos el color del resplandor.</P>
+            <div id="resplandor">
+                resplandor hacia fueraa
+                box shadow: 0px 0px 0px color <br> 
+                            :expande (arriba + , abajo -) expande hacia los lados el grosor de la expansion
+            </div>
+        </article>
+
+        <article>
+            <h2>Sombras en textos</h2>
+            <p> En el caso de las sombras en textos utilizamos la etiqueta 'text-shadow', que funciona exactamente igual que 'box-shadow':</p>
+            <p id="sombraTexto"> text shadow: 0px 0px 0px color
+                
+                <ul>
+                    <li>El primer valor (10px) es la separación horizontal de la sombra (hacia la derecha, ya que es positivo).</li>
+                    <li>El segundo valor (10px) es la separación vertical de la sombra (hacia abajo, ya que es positivo).</li>
+                    <li>El tercer valor (5px) es la suavidad de la sombra.</li>                        
+                    <li>El último valor (gray) es el color de la sombra.</li>
+                </ul>
+                
+        </article></p>
+
+        <article>
+            <h2>Multiples sombras en el mismo elementos</h2>
+            <p>Para aplicar más de una sombra a un mismo elemento debemos añadir los diferentes parámetros de cada una de las sombras separadas por comas:</p>
+            <img src="imagenes/multiplesSombras.png" alt="">
+            <div id="multipleSombras"></div>
+        </article>
+        
+    </section>
+    
+    <aside>
+        <h3>Links</h3>
+        <p> Ir a otra pagina </p>
+    </aside>
+    <footer>
+        <p> Contactos con: Camilo Garzon</p>
+    </footer>
+</body>
+</html>

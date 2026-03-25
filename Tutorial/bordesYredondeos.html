@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style1.css">
+    <link rel="stylesheet" href="css/bordes.css">
+
+    <title>Bordes y Redondeos</title>
+</head>
+<body>
+    <header> <h1> Tutorial CSS bordes </h1> </header>
+    <nav>
+        <ul>    
+            <li><a href="index.html"> Home </a></li>
+            <li><a href="bordesYredondeos.html"> Bordes </a></li>
+            <li> <a href="sombras.html"> Sombras </a></li>   <!-- hacer -->
+            <li><a href="posicion.html">Posicion</a></li> <!-- hacer -->
+            <li><a href="transformacion.html"> Transformacion </a></li> <!-- hacer -->
+            <li><a href="formulario.html"> Formularios </a></li> <!-- hacer -->
+            <li><a href="imagenes.html"> Imagenes </a></li> <!-- hacer -->
+            <li><a href="iframe.html"> Iframe </a></li> <!-- hacer -->
+            <li><a href="transiciones.html"> Transiciones</a></li> <!-- hacer -->
+            <li><a href="columnas.html"> Columnas </a></li> <!-- hacer -->
+            <li><a href="video.html"> Videos </a></li> <!-- hacer -->
+            <li><a href="audio.html"> Audio </a></li> <!-- hacer -->
+            <li><a href="transparencias.html"> Transparencias </a></li> <!-- hacer -->
+            <li><a href="animacion.html"> Animacion </a></li> <!-- hacer -->
+            <li><a href="SVG.html"> SVG </a></li> <!-- hacer -->
+            <li><a href="contenidoEditable.html"> Contenido Editable </a></li> <!-- hacer -->
+            <li><a href="storage.html"> Storage </a></li> <!-- hacer -->
+        </ul>
+    </nav>
+
+    <section>
+        <h2>Lineas separadoras horizontales</h2>
+        <article>
+            <p>
+                Existen dos formas para crear una línea separadora horizontal y una única forma para crear una línea separadora vertical.
+                Para crear una línea horizontal la forma fácil y rápida es utilizar la etiqueta hr <hr>, que no se cierra y que crea una línea horizontal simple.
+            </p>
+            <p>
+                En lo referente a los tipos de bordes existen las siguientes posibilidades:
+                <br>Esta etiqueta admite algunas características CSS como el grosor de la línea (border-width), la anchura (width), el color (border-color) o el tipo de línea (border-style).
+                <pre> <!-- pre lo deja tal cual copiaste o se coloca el text, etc-->
+                    <br><b>none:</b> sin línea.
+                    <br><b>solid:</b> con línea continua (valor por defecto).
+                    <br><b>dotted:</b> línea punteada.
+                    <br><b>dashed:</b> línea discontinua (segmentos cortos de línea).
+                    <br><b>inset:</b> línea con el color en bajorelieve.
+                    <br><b>outset:</b> línea que simula el relieve.
+                </pre>
+            </p>    
+            <h3>Ejemplo: </h3>
+            <hr>
+            <hr id="dashed"> 
+        </article>    
+
+
+        <article>
+            <h2>Lineas separadoras verticales</h2>
+            <div>
+                Para crear líneas verticales tenemos que definir uno de los 4 bordes que tiene una caja (< div >), 
+                utilizando una (o varias) de estas propiedades:
+                Si se quiere añadir una única línea habría que añadir sólo una de estas líneas.
+            </div>
+            <h3> Ejemplo: </h3>
+            <div id="verticales"> </div>
+        </article>
+
+        <article>
+            <h2>Bordes Simples</h2>
+            <p>
+                Para poder indicar un borde determinado con un color y un grosor concreto para un < div >, dentro del código CSS, utilizamos la propiedad 'border', que utiliza el siguiente formato:
+                <br>En este ejemplo, el valor '2px establece el grosor del borde en 2 píxeles, el valor 'solid' especifica el tipo de borde, mientras que finalmente se indica el color, 
+                ya sea utilizando el nombre de color, o bien el código de color en hexadecimal (anteponiendo el símbolo #).    
+
+            </p>
+            <div id="bordeSimple">
+                <p>nose</p>
+            </div>
+        </article>
+
+
+    <h2>Bordes redondeados</h2>
+        <article>
+            <p>
+                Con la propiedad border-radius tenemos la posibilidad de crear < div > 
+                con las esquinas con bordes redondeados, pudiendo especificar la suavidad de las esquinas de manera conjunta o cada una de las esquinas por separado.
+                <br>Para poder visualizar una esquina con borde redondeado, además de la propiedad border-radius, 
+                tenemos que definir un borde normal (con border) y/o indicar un color de fondo (con background-color).
+            </p>
+            
+        <h3>Ejemplos</h3>
+        <div id="bordeRedondeados">
+            Borde redondeado
+        </div>
+
+        <br>
+
+        <div id="bordeDiferente">
+            Ejemplos de border differentes
+        </div>
+
+        </article>    
+    </section>   
+    <aside>
+        <h3>Links</h3>
+        <p> Ir a otra pagina </p>
+    </aside>
+    <footer>
+        <p> Contactos con: Camilo Garzon</p>
+    </footer> 
+</body>
+</html>

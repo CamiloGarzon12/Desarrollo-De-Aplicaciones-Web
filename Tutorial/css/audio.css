@@ -1,0 +1,28 @@
+table {
+    border-collapse: separate;
+    border-spacing: 8px;
+    font-family: Arial, sans-serif;
+}
+
+th,
+td {
+    padding: 5px 8px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#th {
+    background-color: #7dbae2;
+    border: 1px solid #25073d;
+    color: white;
+    font-weight: bold;
+}
+
+#di {
+    width: 600px;
+    height: auto;
+    padding: 10px;
+    background-color: #dadada;
+    border: 1px solid #302f70;
+    border-radius: 5px;
+}

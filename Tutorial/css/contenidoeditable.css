@@ -1,0 +1,15 @@
+#editable {
+    width: 500px;
+    height: 200px;
+    background-color: #e3b1f0;
+    border: 1px solid #9452ca;
+    overflow: auto;
+}
+#di {
+    width: 850px;
+    height: auto;
+    padding: 10px;
+    background-color: #bebebed3;
+    border: 1px solid #67676b;
+    border-radius: 5px;
+}

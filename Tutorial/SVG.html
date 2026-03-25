@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial</title>
+    <link rel="stylesheet" href="css/style1.css">
+    <link rel="stylesheet" href="css/SVG.css">
+</head>
+
+<body>
+    <header>
+        <h1>Tutorial HTML5 CSS</h1>
+    </header>
+    <nav>
+        <ul>    
+            <li><a href="index.html"> Home </a></li>
+            <li><a href="bordesYredondeos.html"> Bordes </a></li>
+            <li> <a href="sombras.html"> Sombras </a></li>   <!-- hacer -->
+            <li><a href="posicion.html">Posicion</a></li> <!-- hacer -->
+            <li><a href="transformacion.html"> Transformacion </a></li> <!-- hacer -->
+            <li><a href="formulario.html"> Formularios </a></li> <!-- hacer -->
+            <li><a href="imagenes.html"> Imagenes </a></li> <!-- hacer -->
+            <li><a href="iframe.html"> Iframe </a></li> <!-- hacer -->
+            <li><a href="transiciones.html"> Transiciones</a></li> <!-- hacer -->
+            <li><a href="columnas.html"> Columnas </a></li> <!-- hacer -->
+            <li><a href="video.html"> Videos </a></li> <!-- hacer -->
+            <li><a href="audio.html"> Audio </a></li> <!-- hacer -->
+            <li><a href="transparencias.html"> Transparencias </a></li> <!-- hacer -->
+            <li><a href="animacion.html"> Animacion </a></li> <!-- hacer -->
+            <li><a href="SVG.html"> SVG </a></li> <!-- hacer -->
+            <li><a href="contenidoEditable.html"> Contenido Editable </a></li> <!-- hacer -->
+            <li><a href="storage.html"> Storage </a></li> <!-- hacer -->
+        </ul>
+    </nav>
+
+    <section>
+        <h2>¿Qué son las imágenes SVG?</h2>
+        <article>
+            <p>Con el elemento SVG (Scalable Vector Graphics) podemos crear imágenes vectoriales redimensionables de
+                manera dinámica o interactiva utilizando diferentes atributos. Al convertirse en 2001 en una
+                recomendación del W3C ya es aceptado en la mayoría de navegadores (Firefox desde la versión 1.5, Opera
+                desde su versión 8, Chrome y Safari de manera conjunta, y también increiblemente Internet Explorer,
+                desde su versión 9).</p>
+            <p>Estos atributos son rect (para crear rectángulos), circle (que no hace falta traducir), line, ellipse,
+                polygon, polyline (multi-lineas) y text.
+                Antes de tratarlos un poco más extensamente, vamos a presentar algunos ejemplos rápidos y socorridos,
+                ... como no ... con banderas de algunos países, ya que la mayoría son fáciles de dibujar.
+                Varios ejemplos simples</p>
+        </article>
+        
+        <article>
+            <h2>Varios ejemplos simples</h2>
+            <h5>Japón</h5>
+
+            <div id="bandera1">
+                <svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="150" height="90" fill="white" stroke="black" stroke-width="1" />
+                    <circle cx="75" cy="45" r="35" fill="red" />
+                </svg>
+            </div>
+
+            <div>
+                <pre>
+svg width="150" height="90" xmlns="http://www.w3.org/2000/svg"
+    rect width="150" height="90"  fill="white" stroke="black" stroke-width="1"/
+circle cx="75" cy="45" r="35" fill="red"/
+/svg;
+	        </pre>
+            </div>
+
+            <h5>Italia</h5>
+            <div id="bandera2">
+                
+                <svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="150" height="90" fill="green" stroke="black" stroke-width="1" />
+                    <rect x="50" y="1" width="50" height="88" fill="white" />
+                    <rect x="100" y="1" width="49" height="88" fill="red" />
+                </svg>
+            </div>
+            <div>
+
+                <pre>
+svg width="150" height="90" xmlns="http://www.w3.org/2000/svg"
+  rect width="150" height="90"  fill="green" stroke="black" stroke-width="1"/
+  rect x="50" y="1" width="50" height="90" fill="white"/
+  rect x="100" y="1" width="50" height="90" fill="red"/
+/svg
+	</pre>
+            </div>
+
+            <h5>Alemania</h5>
+            <div id="bandera3">
+                
+                <svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="150" height="90" fill="black" stroke="black" stroke-width="1" />
+                    <rect x="1" y="30" width="148" height="30" fill="red" />
+                    <rect x="1" y="60" width="148" height="29" fill="yellow" />
+                </svg>
+            </div>
+            <div>
+
+                <pre>
+svg width="150" height="90" xmlns="http://www.w3.org/2000/svg"
+  rect width="150" height="90"  fill="black" stroke="black" stroke-width="1"/
+  rect x="0" y="30" width="150" height="30" fill="red"/
+  rect x="0" y="60" width="150" height="30" fill="yellow"/
+/svg
+            </pre>
+            </div>
+
+            <h5>Catalunya</h5>
+            <div id="bandera6">
+
+                <svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="150" height="90" fill="yellow" stroke="black" stroke-width="1" />
+                    <rect x="0" y="10" width="150" height="10" fill="red" />
+                    <rect x="0" y="30" width="150" height="10" fill="red" />
+                    <rect x="0" y="50" width="150" height="10" fill="red" />
+                    <rect x="0" y="70" width="150" height="10" fill="red" />
+                </svg>
+            </div>
+
+            <pre>
+  rect width="150" height="90"  fill="yellow" stroke="black" stroke-width="1"/
+  rect x="0" y="10" width="150" height="10" fill="red"/
+  rect x="0" y="30" width="150" height="10" fill="red"/
+  rect x="0" y="50" width="150" height="10" fill="red"/
+  rect x="0" y="70" width="150" height="10" fill="red"/
+            </pre>
+            </div>
+            
+            <h5>Noruega</h5>
+            <div id="bandera4">
+
+                <svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="150" height="90" fill="red" stroke="black" stroke-width="1" />
+                    <rect x="38" y="1" width="30" height="88" fill="white" />
+                    <rect x="1" y="33" width="148" height="30" fill="white" />
+                    <rect x="45" y="0" width="16" height="90" fill="blue" />
+                    <rect x="0" y="40" width="150" height="16" fill="blue" />
+                </svg>
+            </div>
+            
+            <div>
+                    <pre>
+  rect width="150" height="90"  fill="red" stroke="black" stroke-width="1"
+  rect x="38" y="0" width="30" height="90" fill="white"
+  rect x="0" y="33" width="150" height="30" fill="white"
+  rect x="45" y="0" width="16" height="90" fill="blue"
+  rect x="0" y="40" width="150" height="16" fill="blue"
+</pre>
+                </div>
+
+                <h5>Suiza</h5>
+                    <div id="bandera5">
+
+                        <svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="150" height="90" fill="red" stroke="black" stroke-width="1" />
+                            <rect x="40" y="33" width="70" height="24" fill="white" />
+                            <rect x="63" y="10" width="24" height="70" fill="white" />
+                        </svg>
+                    </div>
+                    
+                        <pre>
+svg width="150" height="90" xmlns="http://www.w3.org/2000/svg"
+rect width="150" height="90"  fill="red" stroke="black" stroke-width="1"/
+  rect x="40" y="33" width="70" height="24" fill="white"/
+  rect x="63" y="10" width="24" height="70" fill="white"/
+/svg
+                </pre>
+                </div>
+
+                <br>
+                Para el dibujo de estas banderas se han utilizado únicamente rectángulos (rect) y un círculo (circle)
+                dentro
+                de sus respectivos (svg), pero existen otros atributos muy interesantes.
+        </article>
+
+
+        <article>
+            <h2>La etiqueta < svg> </h2>
+            <h3 >< svg> </h3>
+
+            <p>Lo primero y obligatorio es agrupar todos los atributos dentro de un < svg>.
+                Cabe decir que en los casos de Catalunya y Noruega (de los ejemplos superiores) los 'rect'
+                utilizados no se han encerrado en un < svg> para no romper la maquetación que iguala a todas las
+                banderas, pero para que su código sea correcto debe estar contenido entre un < svg> y un < /svg>.</p><br>
+            
+            <div id="di">
+                < svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+                    < /svg>
+            </div>
+
+            <br><p>En este caso se crea un "lienzo" de 300 píxeles de ancho por 200 píxeles de alto. Si dentro de estos 2
+                tags no se introduce ningún atributo no se dibuja nada.</p><br><br>
+
+            <h3>rect</h3>
+            <p>Para la creación de rectángulos y cuadrados tenemos el atributo rect, que tiene las siguientes
+                propiedades (las que no se utilicen se pueden omitir):</p><br>
+
+            <div id="columnasvg">
+                <li><b>x</b>: Coordenada horizontal desde donde se va a empezar a dibujar el rectángulo.</li>
+                <li><b>y</b>: Coordenada vertical desde donde se va a empezar a dibujar el rectángulo.</li>
+                <li><b>rx</b>: Suavidad de los bordes horizontales (el valor 0 equivale a esquinas puntiagudas "no redondeadas")</li>
+                <li><b>ry</b>: Suavidad de los bordes verticales (el valor 0 equivale a esquinas puntiagudas "no redondeadas")</li>
+                <li><b>width</b>: Anchura del rectángulo.</li>
+                <li><b>height</b>: Altura del rectángulo.</li>
+                <li><b>fill</b>: Color del relleno (en código hexadecimal o escribiendo directamente el nombre del color)</li>
+                <li><b>stroke</b>: Color de la línea que rodea al rectángulo.</li>
+                <li><b>stroke-width</b>: Grosor de la línea (en píxeles).</li>
+                <li><b>opacity</b>: Opacidad (0 es transparencia total y 1 opacidad total).</li>
+            </div><br>
+
+            <div id="di">
+                < rect x="0" y="0" rx="12" ry="12" width="60" heigh="60" fill="gold" stroke="green" stroke-width="1"
+                    opacity="0.8" />
+            </div><br>
+
+            <svg width="160" height="80" xmlns="http://www.w3.org/2000/svg">
+                <rect x="30" y="5" rx="12" ry="12" width="60" height="60" fill="gold" stroke="green" stroke-width="1"
+                    opacity="0.8" />
+            </svg>
+
+            <p>En este caso se trataría de un cuadrado de unas dimensiones de 60 píxeles de ancho por 60 píxeles de
+                alto, que empieza a dibujar en las coordenadas 0/0 (tomando como inicio la esquina superior izquierda
+                donde está ubicado el svg), con unos ángulos suaves y redondeados (12). Con un color oro (gold) de
+                relleno, un grosor de 1 píxel de color verde y todo con una transparencia del 80%.</p>
+            <br>
+
+            <h3>circle</h3>
+            <p>Para la creación de círculos (no elipses, para los que existe un atributo propio):</p><br>
+
+            <div id="columnasvg">
+                <li><b>cx</b>: Coordenada horizontal del centro del círculo.</li>
+                <li><b>cy</b>: Coordenada vertical del centro del círculo.</li>
+                <li><b>r</b>: Radio del círculo (es la mitad de su anchura o altura total).</li>
+                <li><b>fill</b>: Color del relleno.</li>
+                <li><b>stroke</b>: Color de la línea que rodea al círculo).</li>
+                <li><b>stroke-width</b>: Grosor de la línea (en píxeles).</li>
+                <li><b>opacity</b>: Opacidad (0 es transparencia total y 1 opacidad total).</li>
+            </div><br>
+
+            <div id="di">
+                < circle cx="100" cy="100" r="45" fill="olive" stroke="black" stroke-width="1" opacity="0.9" />
+            </div>
+
+            <svg width="150" height="120" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="75" cy="55" r="45" fill="olive" stroke="black" stroke-width="1" opacity="0.9" />
+            </svg>
+            
+
+            <p>Círculo con un radio de 45px (por lo tanto medirá 90 píxeles de ancho y alto), ubicado el centro del
+                círculo en las coordenadas 100/100. Con un color 'oliva' de relleno, un grosor de 1 píxel de color negro
+                y todo con una opacidad del 90%.</p>
+
+            <h3>ellipse</h3>
+            <p>Para la creación de círculos (no elipses, para la que existe un atributo propio):</p><br>
+
+            <div id="columnasvg">
+                <li><b>cx</b>: Coordenada horizontal del centro de la elipse.</li>
+                <li><b>cy</b>: Coordenada vertical del centro de la elipse.</li>
+                <li><b>rx</b>: Radio horizontal de la elipse (la mitad de su anchura total).</li>
+                <li><b>ry</b>: Radio vertical de la elipse (la mitad de su altura total).</li>
+                <li><b>fill</b>: Color del relleno.</li>
+                <li><b>stroke</b>: Color de la línea que rodea a la elipse.</li>
+                <li><b>stroke-width</b>: Grosor de la línea.</li>
+                <li><b>opacity</b>: Opacidad (0 es transparencia total y 1 opacidad total).</li>
+            </div><br>
+
+            <div id="di">
+                < ellipse cx="100" cy="100" rx="50" ry="25" fill="purple" stroke="black" stroke-width="1" />
+            </div>
+
+            <svg width="150" height="80" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="83" cy="35" rx="50" ry="25" fill="purple" stroke="black" stroke-width="1" />
+            </svg>
+
+            <p>Ellipse con un radio horizontal de 50px (por lo tanto mediría 100 píxeles de ancho), y un radio vertical
+                de 25 (tendrá una altura total de 50 píxeles) ubicado (el centro de la elipse) en las coordenadas
+                100/100. Con un color púrpura de relleno y un grosor de 1 píxel de color negro (sin transparencia, ya
+                que se ha omitido -opacity-).</p>
+
+            <h3>line</h3>
+            <p>Se puedan crear líneas rectas, pudiendo especificar el tipo de línea:</p><br>
+            
+            <div id="columnasvg">
+                <li><b>x1</b>: Coordenada horizontal inicial desde donde se empezará a dibujar la línea.</li>
+                <li><b>x2</b>: Coordenada horizontal final hasta donde llegará la línea.</li>
+                <li><b>y1</b>: Coordenada vertical inicial desde donde se empezará a dibujar la línea.</li>
+                <li><b>y2</b>: Coordenada vertical final hasta donde se dibujará la línea.</li>
+                <li><b>stroke</b>: Color de la línea.</li>
+                <li><b>stroke-width</b>: Grosor de la línea.</li>
+                <li><b>stroke-dasharray</b>: Tipo de línea.</li>
+                <li><b>opacity</b>: Opacidad (0 es transparencia total y 1 opacidad total).</li>
+            </div>
+
+            <div id="di">
+                < line x1="0" y1="0" x2="260" y2="40" stroke="fuchsia" stroke-width="4" stroke-dasharray="18,7,9,20" />
+            </div>
+
+            <svg width="300" height="120" xmlns="http://www.w3.org/2000/svg">
+                <line x1="38" y1="10" x2="300" y2="50" stroke="fuchsia" stroke-width="4"
+                    stroke-dasharray="18,7, 9, 20" />
+                <line x1="38" y1="80" x2="84" y2="80" stroke="fuchsia" stroke-width="4"
+                    stroke-dasharray="18,7, 9, 20" />
+                <text x="40" y="93" style="font-size:12px">
+                    18
+                </text>
+                <text x="58" y="76" style="font-size:12px">
+                    7
+                </text>
+                <text x="64" y="93" style="font-size:12px">
+                    9
+                </text>
+                <text x="74" y="76" style="font-size:12px">
+                    20
+                </text>
+            </svg><br>
+
+            <p>Línea que va desde la posición 0,0 (esquina superior izquierda definida por el svg) hasta 260 píxeles a
+                la derecha y 40 hacia abajo (osea, será una línea diagonal) de un color fucsia de 4 píxeles de grosor y
+                con un tipo de línea discontinua.
+                Los 4 valores de stroke-dasharray (18,7, 9,29) indican (por parejas) la continuidad de la línea. Así,
+                los dos primeros valores (18,7) indican, el primero, un tramo visible de una longitud de 18 píxeles,
+                seguido de un tramo de linea no visible de 7 píxeles. Seguidamente, los dos valores siguientes (9,20),
+                indican un tramo de 9 píxeles de línea visible, seguido de 20 píxeles de tramo no visible, repitiendo
+                dichos valores hasta el final de la longitud de la línea.</p><br>
+
+            <h3>polyline</h3>
+            <p>Con más potencia que line, con polyline es posible crear múltiples líneas que normalmente forman figuras
+                con una forma abierta.</p><br>
+
+            <div id="columnasvg">
+                <li><b>points</b>: Coordenadas (en parejas) que describen la coordenada y vertical de cada punto.</li>
+                <li><b>fill</b>: Indica el color del relleno -si tiene- (si no se desea relleno, se indica -none-).</li>
+                <li><b>stroke</b>: Color de la línea.</li>
+                <li><b>stroke-width</b>: Grosor de la línea.</li>
+            </div>
+
+            <div id="di">
+                < polyline points="0,90, 10,90, 10,40, 40,10, 50,20, 50,10, 60,10, 60,30, 70,40, 70,90, 80,90"
+                    fill="none" stroke="black" stroke-width="3" />
+            </div>
+
+            <svg width="300" height="120" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="0,90, 10,90, 10,40, 40,10, 50,20, 50,10, 60,10, 60,30, 70,40, 70,90, 80,90"
+                    fill="none" stroke="black" stroke-width="3" transform="translate(30,0)" />;
+            </svg><br>
+
+            <p>Con estas 10 líneas se dibuja el contorno de una casa. Las líneas se describen por parejas, siendo los
+                valores del primer punto (0,90, coordenada situada en la esquina inferior izquierda del espacio definido
+                por el svg), que describe una línea que se extiende hasta las coordenadas descritas en el siguiente par
+                de valores (10,90). Es decir, la primera línea se extiende desde la coordenada (x=0/y=90) hasta la
+                coordenada (x=10/y=90).
+                Así, estos primeros 4 valores dibujan una línea horizontal de 10 píxeles. Para todo este conjunto de
+                líneas se utiliza un color negro de 3 píxeles de grosor sin ningún tipo de relleno.</p><br>
+
+            <h3>polygon</h3>
+            <p>Con más potencia que line y muy parecido a polyline, con polygon es posible crear figuras de forma
+                normalmente cerradas, a diferencia que polyne, que está más orientado a figuras abiertas.</p><br>
+
+            <div id="columnasvg">
+                <li><b>points</b>: Coordenadas (en parejas) que describen la coordenada y vertical de cada punto.</li>
+                <li><b>fill</b>: Indica el color del relleno (si no se desea, se indica -none-).</li>
+                <li><b>fill-opacity</b>: Indica si tiene relleno (si no se desea relleno, se indica -none-).</li>
+                <li><b>stroke</b>: Color de la línea (si no se desea líneas, se indica -none-)</li>
+                <li><b>stroke-width</b>: Grosor de la línea.</li>
+                <li><b>stroke-opacity</b>: Opacidad de la línea (de 0 a 1).</li>
+            </div><br>
+
+            <div id="di">
+                < polygon points="50,0, 82,100, 0,37, 100,37, 20,100, 50,0" fill="gold" stroke="black"
+                    stroke-width="3" /><br>
+                < polygon points="50,0, 62,37, 100,37, 70,61, 82,100,  50,75,  20,100,  31,61, 0,37,  39,37,  50,0"
+                    fill="gold" stroke="black" stroke-width="3" />
+            </div><br>
+
+            <svg width="350" height="110" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="50,0, 82,100, 0,37, 100,37, 20,100, 50,0" fill="gold" stroke="black" stroke-width="3"
+                    transform="translate(30,0)" />;
+                <polygon points="50,0, 62,37, 100,37, 70,61, 82,100, 50,75, 20,100, 31,61, 0,37, 39,37, 50,0"
+                    fill="gold" stroke="black" stroke-width="3" transform="translate(180,0)" />;
+            </svg><br>
+
+            <p>Con estos dos polígonos se representan dos estrellas basadas en una misma forma. El primer polígono
+                compuesto por 5 líneas y el segundo, algo más elaborado, compuesto por 10 líneas.</p>
+            <p><br>Las líneas se describen y dibujan siempre por parejas. Por ejemplo, en la primera estrella, los valores
+                del primer punto (50,0: situado en la esquina superior central) describe una línea que va hasta las
+                coordenadas descritas en el siguiente par de valores (82,100). Así, estos primeros 4 valores dibujan una
+                línea en diagonal que va desde el punto superior de la estrella hasta su extremo inferior derecho. Ambos
+                polígonos tienen definido un relleno (fill) y una línea con color (negro) y grosor (3), por lo que
+                podemos ver que, aunque comparten la misma forma, ambas estrellas son bastante diferentes en cuanto a su
+                construcción.</p><br>
+            <p>Sin embargo, si en ambos polígonos sustituimos stroke="black" por stroke="none", el resultado visual de
+                ambos polígonos es idéntico:</p>
+            <svg width="350" height="110" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="50,0, 82,100, 0,37, 100,37, 20,100, 50,0" fill="gold" stroke="none" stroke-width="3"
+                    transform="translate(30,0)" />;
+                <polygon points="50,0, 62,37, 100,37, 70,61, 82,100, 50,75, 20,100, 31,61, 0,37, 39,37, 50,0"
+                    fill="gold" stroke="none" stroke-width="3" transform="translate(180,0)" />;
+            </svg>
+
+            <br>
+            <h3>text</h3>
+            <p>Permite "dibujar" texto (vectorial), pudiendo personalizar la rotación de cada una de las letras que
+                componen dicho texto.</p><br>
+
+            <div id="columnasvg">
+                <li><b>font-family</b>: Indica el tipo de letra a utilizar (especificado en el código CSS).</li>
+                <li><b>font-size</b>: Tamaño del texto.</li>
+                <li><b>font-weight</b>: Estilo del texto (bold..).</li>
+                <li><b>fill</b>: Color del relleno del texto.</li>
+                <li><b>stroke</b>: Color de las líneas (si no se desean líneas, se indica -none-)</li>
+                <li><b>stroke-width</b>: Grosor de las líneas que dibujan el texto.</li>
+                <li><b>x</b>: Coordenada horizontal del texto.</li>
+                <li><b>y</b>: Coordenada vertical del texto.</li>
+                <li><b>dx</b>: Coordenada horizontal de inicio tomando como punto de partidas el valor x.</li>
+                <li><b>dy</b>: Coordenada vertical de inicio tomando como punto de partidas el valor y.</li>
+                <li><b>rotate</b>: Grados de rotación del texto (pudiendo especificar la rotación de cada una de las letras).</li>
+            </div>
+
+                    <div id="di">
+                        < text x="30" y="35" rotate="17 0 -9 11 10 -3" fill="red" stroke="white" stroke-width="2">
+                            Javier
+                            < /text>
+                    </div><br>
+
+                <svg width="350" height="64" xmlns="http://www.w3.org/2000/svg">
+                    <text x="30" y="33" font-family="font1_negrita" font-size="50px" rotate="17 0 -9 11 10 -3"
+                        fill="red" stroke="white" stroke-width="2">
+                        Javier
+                    </text>
+                </svg>
+
+            </div>
+            <p>Con este cógido se crea un imagen vectorial de un texto en el que se han definido una serie de parámetros
+                comunes para todo el texto (tipo de letra, tamaño, colores y posición), al mismo tiempo que se definido
+                un grado de rotación diferente para cada una de las letras que forman el texto (siendo 17º para la letra
+                "J", 0 grados para la "a" o bien -9º, que realiza una rotación de la letra "v" hacia la izquierda.</p>
+        </article>
+    </section>
+    <aside>
+        <h3>Links</h3>
+        <p> Ir a otra pagina </p>
+    </aside>
+    <footer>
+        <p> Contactos con: Camilo Garzon</p>
+    </footer>
+</body>
+
+</html>

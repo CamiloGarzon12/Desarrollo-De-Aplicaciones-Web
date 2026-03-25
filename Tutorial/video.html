@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style1.css">
+    <link rel="stylesheet" href="css/video.css">
+
+    <title> Video </title>
+</head>
+
+<body>
+    <header>
+        <h1>Tutorial video HTML5 Y CSS</h1>
+    </header>
+    
+    <nav>
+        <ul>    
+            <li><a href="index.html"> Home </a></li>
+            <li><a href="bordesYredondeos.html"> Bordes </a></li>
+            <li> <a href="sombras.html"> Sombras </a></li>   <!-- hacer -->
+            <li><a href="posicion.html">Posicion</a></li> <!-- hacer -->
+            <li><a href="transformacion.html"> Transformacion </a></li> <!-- hacer -->
+            <li><a href="formulario.html"> Formularios </a></li> <!-- hacer -->
+            <li><a href="imagenes.html"> Imagenes </a></li> <!-- hacer -->
+            <li><a href="iframe.html"> Iframe </a></li> <!-- hacer -->
+            <li><a href="transiciones.html"> Transiciones</a></li> <!-- hacer -->
+            <li><a href="columnas.html"> Columnas </a></li> <!-- hacer -->
+            <li><a href="video.html"> Videos </a></li> <!-- hacer -->
+            <li><a href="audio.html"> Audio </a></li> <!-- hacer -->
+            <li><a href="transparencias.html"> Transparencias </a></li> <!-- hacer -->
+            <li><a href="animacion.html"> Animacion </a></li> <!-- hacer -->
+            <li><a href="SVG.html"> SVG </a></li> <!-- hacer -->
+            <li><a href="contenidoEditable.html"> Contenido Editable </a></li> <!-- hacer -->
+            <li><a href="storage.html"> Storage </a></li> <!-- hacer -->
+        </ul>
+
+    </nav>
+
+    <section>
+        <h2>Diferentes estandares de video</h2>
+        <article>
+            <p>Aunque el código HTML5 para la inserción de vídeo directamente en HTML5 es muy sencillo, 
+                todavía tiene un único inconveniente. No todos los navegadores aceptan todos los formatos de vídeo existentes. 
+                De hecho de los 3 estándares existentes, el único navegador que los acepta a todos es Chrome.</p>
+            <h3>Formatos</h3>
+            <img src="formatos/foto.png" alt="">
+
+        </article>        
+
+        <article>
+            <h2>Video</h2>
+            <p>El código HTML estándar para visualizar un único formato de vídeo sería: <br>
+                En el tag < video > es posible incorporar un gran número de atributos que nos ayudan a poder controlar mejor el video, como son:
+            </p><br>
+            <p>
+                <h3>Atributos</h3>
+                <ul>
+                    <li><b>width:</b> Indica la anchura del vídeo, expresada en píxeles (px) o en porcentaje (%)</li>
+                    <li><b>height:</b> Indica la altura del vídeo, expresada en píxeles (px) o en porcentaje (%)</li>
+                    <li><b>controls:</b> Establece si tendrá la barra de navegación (play, stop, volumen...) o no</li>
+                    <li><b>autoplay:</b> Indica si el vídeo se inicia detenido o ya aparece por defecto reproduciéndose</li>
+                    <li><b>loop:</b> Establece si al acabar el vídeo, éste debe volver a empezar o no</li>
+                    <li><b>muted:</b> Indica si el audio se reproduce o se reproduce sin audio</li>
+                    <li><b>preload:</b> Indica si el vídeo se empieza a cargar cuando el navegador carga la página html</li>
+                    <li><b>poster:</b> Da la posibilidad de establecer una imagen (jpg, gif o png) como fotograma inicial del video</li> 
+                    
+
+                </ul>
+
+                <video width="800" height="600" controls autoplay loop muted>
+                    <source src="formatos/Silksong.mp4" type="video/mp4"/>
+                    Tu navegador no soporta el video
+                </video>                
+            </p>
+            
+               
+
+        </article>
+        
+        <article>
+             <h2>Añadir un video de Youtube</h2>
+                <p>
+                    Para añadir un vídeo de Youtube lo único que tenemos que hacer es:
+                    <ol>
+                        <li>Ir a la web de www.youtube.com y acceder al vídeo que quieras añadir a tu web.</li>
+                        <li>Hacer clic con el botón derecho del ratón sobre el vídeo</li>
+                        <li>Seleccionar la opción "Copiar código de inserción".</li>
+                        <li>Ya dentro del editor de HTML, crear un DIV y pegar dentro el contenido que se ha copiado en el punto anterior, que será algo parecido al siguiente código:</li>
+                    </ol>
+
+                    <div id="di"> < iframe width="640" height="360" src="http://www.youtube.com/embed/
+                        _93kDSPlKIM?feature=player_detailpage" frameborder="0" allowfullscreen>< /iframe>
+                    </div>
+                    <h3>Ejemplo</h3>
+                    <div> 
+                        <iframe width="744" height="427" src="https://www.youtube.com/embed/2oOVXhx6dHk" title="Hollow Knight - Sisters of Battle (Radiant Difficulty, Nail Only, No Damage)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+        </article>
+    </section>
+
+    <aside>
+        <h3>Links</h3>
+        <p> Ir a otra pagina </p>
+    </aside>
+    <footer>
+        <p> Contactos con: Camilo Garzon</p>
+    </footer>
+</body>
+</html>

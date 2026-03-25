@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARQUITECTURA FRONTEND</title>
+
+    <style>
+        #movimiento {
+        display: inline-block;
+        white-space: nowrap;
+        animation: mover 4s infinite alternate ease-in-out;
+        }
+
+        @keyframes mover {
+        from {
+            transform: translateX(5%);
+        }
+        to {
+            transform: translateX(155%);
+        }
+}
+    </style>
+
+</head>
+<body>
+    <header style="
+        background-color:#5B21B6;
+        overflow: hidden;
+        color: white;
+            ">
+       <h1 id="movimiento">ARQUITECTURAS FRONTEND</h1>
+    </header> 
+    
+    <nav style="background-color:#DDD6FE; 
+            border-radius: 10px;
+            
+                ">
+        <ul style="display: flex;
+            gap: 100px;
+            list-style: none;
+            padding: 10px 10px 10px 10px;
+            justify-content: center;
+            font-weight: bold;
+            text-decoration: none;
+             
+        ">
+
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="ArquitecturasWeb.html">Arquitecturas Web</a></li>  
+            <li><a href="frontend.html">Frontend</a></li>  
+        </ul>
+    </nav>
+
+    <section style="color: #080808;">
+        <h2 style="text-align: center;">TIPOS DE ARQUITECTURA FRONTEND</h2>
+        <article style="background-color: #EDE9FE;">
+            <div style="
+                    text-align: justify;
+                    padding: 5px 10px 5px 10px;
+                    border-radius: 10px;  
+            " >
+                <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);">INTRODUCCION</h2>
+                <p>
+                    El frontend se basa en tres tecnologías fundamentales.
+                    <ul>
+                        <li><b>HTML:</b> Se encarga de la estructura de la página web.</li>
+                        <li><b>CSS</b> Se utiliza para el diseño y la apariencia visual. Permite aplicar colores
+                            ,tamaños, pisiciones y estilos a los elementos.</li>
+                        <li><b>JavaScript:</b> Permite agregar interactividad y dinamismo. Se usa para validar formularios
+                            , manejar eventos, actualizar contenido y crear animaciones.</li>
+                    </ul>
+                </p>
+                    
+            </div>
+        </article>
+
+        <br>
+
+        <article style="background-color: #DDD6FE;">
+            <div style="
+                    text-align: justify;
+                    padding: 5px 10px 5px 10px;
+                    border-radius: 10px;  
+            " >
+                <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);">SPA (SINGLE PAGE APPLICATION)</h2> 
+                <p>
+                    Una SPA es una aplicación que funciona en una sola página web, donde el contenido se actualiza dinámicamente sin recargar toda la página. Utiliza JavaScript para modificar el contenido en tiempo real.
+                    <br> Este tipo de arquitectura es común en aplicaciones modernas como redes sociales y plataformas interactivas.
+                    
+                    <h3>Características</h3>
+                    <ul>
+                        <li>Mayor velocidad de navegación.</li>
+                        <li>Experiencia de usuario más fluida.</li>
+                        <li>Menos recargas de página.</li>
+                    </ul>
+
+                    <h3>Ventajas</h3>
+                    <ul>
+                        <li>SEO más complejo.</li>
+                        <li>Navegación dinámica.</li>
+                        <li>Uso intensivo de JavaScript.</li>
+                    </ul>
+
+                    <h3>Desventajas</h3>
+                    <ul>
+                        <li>Carga inicial única.</li>
+                        <li>Mayor carga inicial.</li>
+                        <li>Mayor complejidad en el desarrollo.</li>
+                    </ul>
+                </p>
+                    
+            </div>
+        </article>
+
+        <br>
+
+        <article style="background-color: #EDE9FE;">
+            <div style="
+                    text-align: justify;
+                    padding: 5px 10px 5px 10px;
+                    border-radius: 10px;  
+            " >
+                <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);">MPA (MULTI PAGE APPLICATION)</h2> 
+                <p>
+                    Una MPA es una aplicación tradicional donde cada interacción del usuario genera una nueva carga de página desde el servidor. 
+                    Cada sección del sitio corresponde a una página diferente.
+                    <br>Es común en sitios informativos o sistemas donde no se requiere alta interactividad.
+                    
+                    <h3>Características</h3>
+                    <ul>
+                        <li>Varias páginas independientes.</li>
+                        <li>Comunicación constante con el servidor.</li>
+                    </ul>
+
+                    <h3>Ventajas</h3>
+                    <ul>
+                        <li>Mejor posicionamiento en buscadores (SEO).</li>
+                        <li>Estructura simple.</li>
+                        <li>Uso intensivo de JavaScript.</li>
+                    </ul>
+
+                    <h3>Desventajas</h3>
+                    <ul>
+                        <li>Navegación más lenta.</li>
+                        <li>Recargas constantes.</li>
+                        <li>Menor fluidez en la experiencia.</li>
+                    </ul>
+                </p>   
+            </div>
+        </article>
+
+        <br>
+
+        <article style="background-color: #DDD6FE;">
+            <div style="
+                    text-align: justify;
+                    padding: 5px 10px 5px 10px;
+                    border-radius: 10px;  
+            " >
+                <h2 style="box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.1);
+                    ">MICRO FRONTENDS</h2> 
+                <p>
+                    Es una arquitectura que divide el frontend en módulos independientes, permitiendo que diferentes equipos trabajen en distintas partes de la aplicación de forma simultánea.
+                    <br>Cada módulo puede desarrollarse y mantenerse por separado, incluso usando diferentes tecnologías.
+                    
+                    <h3>Características</h3>
+                    <ul>
+                        <li>Módulos independientes.</li>
+                        <li>Desarrollo distribuido.</li>
+                        <li>Integración de múltiples tecnologías.</li>
+                    </ul>
+
+                    <h3>Ventajas</h3>
+                    <ul>
+                        <li>Escalabilidad.</li>
+                        <li>Mejor organización del código.</li>
+                        <li>Facilita el trabajo en equipo.</li>
+                    </ul>
+
+                    <h3>Desventajas</h3>
+                    <ul>
+                        <li>Mayor complejidad.</li>
+                        <li>Integración más difícil.</li>
+                        <li>Menor fluidez en la experiencia.</li>
+                    </ul>
+                </p>      
+                    
+            </div>
+        </article>
+    </section>
+    
+    <br>
+    
+<section >
+        <table border="2" width="700" height="300" align="center" style="border-color: #D1D5DB;"> 
+            <tr>
+                <th colspan="4">Cuando usar cada tipo</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th style="color: #7C3AED;">SPA</th>
+                <th style="color: #7C3AED;">MPA</th>
+                <th style="color: #7C3AED;">Micro Frontends</th>
+            </tr>
+            <tr>
+                <td>Se recomienda</td>
+                <td>  
+                    Se necesita una aplicación rápida y dinámica.
+                    <br>Hay mucha interacción del usuario.
+                    <br>Se busca una experiencia fluida.
+                </td>
+                <td> 
+                    El contenido es más informativo.
+                    <br>Se requiere buen posicionamiento SEO.
+                    <br>La aplicación no es altamente interactiva.
+                </td>
+                <td>
+                    La aplicación es grande.
+                    <br>Existen varios equipos de desarrollo.
+                    <br>Se necesita escalar el frontend.
+                </td>
+            </tr>
+            <tr>
+                <td>Ejemplo</td>
+                <td>Redes sociales o dashboards.</td>
+                <td>Páginas institucionales o blogs.</td>
+                <td>Plataformas grandes o sistemas empresariales.</td>
+            </tr>
+            
+        </table>
+    </section>
+
+    <br>
+    
+    <aside style="
+        background-color: #F5F3FF;
+        border-radius: 10px;
+        display: flex;
+        padding: 3px 0px 3px 5px;
+        gap: 50px;
+        justify-content: center;
+    ">
+
+        <h3>Contenido</h3>
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="ArquitecturasWeb.html">Arquitectura Web</a></li>
+            <li><a href="frontend.html">Frontend</a></li>
+        </ul>
+
+        <h3>Temas Clave</h3>
+        <ul>
+            <li>Escalabilidad</li>
+            <li>Seguridad</li>
+            <li>Rendimiento</li>
+            <li>Disponibilidad</li>
+        </ul>
+
+        <h3>Conceptos</h3>
+        <ul>
+            <li><b>Frontend:</b> Parte visual</li>
+            <li><b>Backend:</b> Lógica</li>
+            <li><b>Base de datos:</b> Almacenamiento</li>
+        </ul>
+    </aside>
+    
+    <br>
+
+    <footer style="background-color: #9B85BE;
+                text-align: center;
+                color: white;
+                padding: 5px 0px 2px 0px;
+    "> <p> &copy; 2026 - Creado por : ANDRES CAMILO GARZON SANCHEZ </p>
+    </footer>
+</body>
+</html>

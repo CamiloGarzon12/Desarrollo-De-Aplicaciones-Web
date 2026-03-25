@@ -1,0 +1,58 @@
+#fondoImagen{
+    width: 350px;
+    height: 90px;
+    background-color: rgb(23, 10, 3, 0.1);
+}
+
+
+#fondoImagen1{
+    width: 200px;
+    height: 300px;
+    background-color: rgba(23, 3, 10, 0.6) ;
+    color: azure;
+    background: url('../imagenes/kuro.jpg');  
+    background-repeat: repeat-y, repeat-x;
+    background-size: 200px 100px;  
+}
+
+#fondoImagen2{
+    width: 900px;
+    height: 600px;
+    background-image: 
+        url(../imagenes/homero.png), 
+        url(../imagenes/gokugif.webp), 
+        url(../imagenes/texto.jpg);
+
+    background-size: 
+        200px,   /* homero */
+        100px,   /* fondo */
+        cover;   /* fondo */
+
+    background-position: 
+        center, 
+        right, 
+        center;
+
+    background-repeat: 
+        no-repeat,
+        repeat-x,
+        no-repeat
+    ;
+
+}
+
+
+#extra{
+    width: 900px;
+    height: 600px;
+    background:url('../imagenes/gokugif.webp');
+    background-attachment: fixed;
+    background-size: 700px 400px;
+}
+
+#extraAdaptable{
+background:url('../imagenes/escritorio.jpg');
+  background-repeat:no-repeat;
+  background-size:cover;
+  color: white;
+}

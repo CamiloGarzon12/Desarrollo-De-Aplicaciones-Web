@@ -1,0 +1,27 @@
+#sombra{
+    box-shadow: 6px 20px 10px black;
+    padding: 10px;
+}
+
+#sombraInterna{
+    box-shadow: 4px 10px 12px black inset;
+    padding: 10px;
+}
+
+#resplandor{
+    width: 500px;
+    height: 200px;
+    background-color: rgb(218, 230, 233);
+    box-shadow: 15px 15px 10px rgb(88, 113, 126);
+    padding: 10px;
+}
+#sombraTexto{
+    text-align: center;
+    text-shadow: 10px 10px 2px gray;
+  
+}
+#multipleSombras{
+    width: 500px;
+    height: 200px;
+    box-shadow: 0px 0px 20px red inset, 0px 0px 25px blue;
+}

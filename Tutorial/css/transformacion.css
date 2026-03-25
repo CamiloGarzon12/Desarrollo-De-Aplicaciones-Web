@@ -1,0 +1,23 @@
+#martillo {
+    transform: translate(200px, 5px);
+}
+
+#martillo2 {
+    transform: translate(50%, 0px);
+}
+
+#martillo3 {
+    transform: rotate(90deg);
+}
+
+#martillo4 {
+    transform: scale(2, 1.75);
+}
+
+#martillo5 {
+    transform: skew(10deg, 25deg);
+}
+
+#martillo6 {
+    transform: translate(200px, 0px) rotate(33deg) scale(0.5, 0.5);
+}
